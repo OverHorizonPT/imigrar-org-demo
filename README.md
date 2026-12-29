@@ -91,3 +91,5 @@ O conteúdo continuou o mesmo; mudou a forma de apresentar.
 ---
 
 Prints de dezembro de 2026. Textos, fotos e marcas pertencem ao imigrar.org e estão aqui só para apresentação.
+
+Desenvolvido por [João Paula](https://github.com/joaopeccanha18) na [OverHorizon](https://github.com/OverHorizonPT).
